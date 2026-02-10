@@ -1,0 +1,14 @@
+{
+  "frontend/src/App.tsx": "Main application component that handles authentication flow and renders either the login page or dashboard based on auth state, without user profile setup.",
+  "frontend/src/hooks/useQueries.ts": "Custom React Query hooks for all backend invoice operations including CRUD, search functionality with proper error handling and cache invalidation.",
+  "frontend/src/pages/LoginPage.tsx": "Landing page with glass morphism authentication UI featuring frosted glass login card, blurred gradient background with animated decorative orbs, enhanced typography with text glow effects, and Internet Identity sign-in.",
+  "frontend/src/pages/Dashboard.tsx": "Main dashboard with glass morphism design featuring animated decorative orbs, frosted glass header, translucent content cards, and manages view state for invoice list, form, and detail views with smooth transitions.",
+  "frontend/src/components/Header.tsx": "Application header with glass morphism styling featuring frosted backdrop blur, translucent navigation bar with accent glow on logo, theme toggle, and user dropdown menu with glass-effect modal.",
+  "frontend/src/components/ProfileSetupModal.tsx": "Modal dialog for first-time user profile setup that prompts for the user's name after initial authentication.",
+  "frontend/src/components/InvoiceList.tsx": "Invoice list view with glass morphism table design featuring translucent frosted cards, glass-effect search input with backdrop blur, enhanced table styling with hover effects, and glass modal for delete confirmation.",
+  "frontend/src/components/InvoiceForm.tsx": "Comprehensive invoice form with glass morphism styling featuring frosted translucent cards, glass-effect input fields with backdrop blur, smooth transitions, and enhanced visual hierarchy for creating and editing invoices.",
+  "frontend/src/components/InvoiceDetail.tsx": "Invoice detail view with glass morphism design displaying formatted invoice data in translucent frosted cards, glass-effect table with backdrop blur, enhanced typography, and smooth hover transitions throughout.",
+  "frontend/src/lib/pdfGenerator.ts": "Utility function that generates and downloads invoices as HTML files with professional styling for printing or saving.",
+  "frontend/src/index.css": "Global styles with glass morphism design system featuring translucent frosted panels, backdrop blur effects, pastel/neutral OKLCH color palette, and custom glass utilities for cards, inputs, buttons, headers, tables, and modals with smooth transitions and subtle accent glows for both light and dark modes.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with glass morphism design tokens including enhanced border radius, glass-specific box shadows, backdrop blur utilities, and custom animations (glass-shimmer, float) to support the translucent frosted aesthetic."
+}
